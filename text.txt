@@ -1,2 +1,3 @@
 The story begins
 The second commit
+The second commit
